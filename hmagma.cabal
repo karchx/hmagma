@@ -25,6 +25,7 @@ source-repository head
 
 library
   exposed-modules:
+      HMagma.Analysis.Dominators
       HMagma.Backend.CudaGen
       HMagma.Frontend.AST
       HMagma.Frontend.Lexer
